@@ -1,2 +1,3 @@
 # project916
-blocklist-nsfw
+this shit can be used to block all porn
+
